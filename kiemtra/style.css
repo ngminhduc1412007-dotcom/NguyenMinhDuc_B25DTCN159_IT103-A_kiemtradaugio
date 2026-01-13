@@ -1,0 +1,26 @@
+body {
+    font-family: cursive;
+    background-color: #fff7ed;
+    color: #92400e;
+}
+header {
+    background-color: #fde68a;
+    text-align: center;
+}
+footer {
+    background-color: #78350f;
+    color: white:
+}
+h3:hover {
+    color: #fed7aa;
+}
+.dv li:hover {
+    color: #78350f
+}
+li {
+    color: black;
+}
+h3 {
+    text-align: center;
+    background-color: #fed7aa;
+}
